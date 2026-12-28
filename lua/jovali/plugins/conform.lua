@@ -17,10 +17,19 @@ return {
                 typescriptreact = { "prettier" },
                 javascriptreact = { "prettier" },
             },
-            format_on_save = {
-                lsp_fallback = false, -- use formatter even if no LSP formatter
-                timeout_ms = 500,     -- optional
+            formatters = {
+                prettier = {
+                    prepend_args = {
+                        "--use-tabs",
+                        "--tab-width", "4",
+                        "--print-width", "120",
+                    },
+                },
             },
+          --format_on_save = {
+          --    lsp_fallback = false, -- use formatter even if no LSP formatter
+          --    timeout_ms = 500,     -- optional
+          --},
         })
     end,
 }

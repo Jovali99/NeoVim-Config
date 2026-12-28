@@ -43,15 +43,22 @@ vim.keymap.set("n", "N", "Nzzzv")
 vim.keymap.set("x", "<leader>p", [["_dP]])
 
 --Yanking into clipboard
-vim.keymap.set({"n", "v"}, "<leader>y", [["+y]])
+vim.keymap.set({ "n", "v" }, "<leader>y", [["+y]])
 vim.keymap.set("n", "<leader>Y", [["+Y]])
 
 --search and replace in file
 vim.keymap.set("n", "<leader>s", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><Left>]])
 
+-- Formatting
+vim.keymap.set("n", "<leader>f", function()
+    require("conform").format({
+        async = true,
+        lsp_fallback = true,
+    })
+end, { buffer = bufnr, desc = "Format buffer" })
 
 --Resize window highlighted lines
-vim.keymap.set('n', '<C-W>l', '20<C-W>>', {noremap = true});
-vim.keymap.set('n', '<C-W>h', '20<C-W><', {noremap = true});
-vim.keymap.set('n', '<C-W>k', '20<C-W>+', {noremap = true});
-vim.keymap.set('n', '<C-W>j', '20<C-W>-', {noremap = true});
+vim.keymap.set('n', '<C-W>l', '20<C-W>>', { noremap = true });
+vim.keymap.set('n', '<C-W>h', '20<C-W><', { noremap = true });
+vim.keymap.set('n', '<C-W>k', '20<C-W>+', { noremap = true });
+vim.keymap.set('n', '<C-W>j', '20<C-W>-', { noremap = true });

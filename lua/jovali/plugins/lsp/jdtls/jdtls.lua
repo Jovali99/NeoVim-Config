@@ -7,7 +7,8 @@ return {
 --      local capabilities = require("cmp_nvim_lsp").default_capabilities()
 
 --      local home = os.getenv("USERPROFILE")
---      local jdtls_jar_path = home .. "\\AppData\\Local\\nvim-data\\mason\\packages\\jdtls\\plugins\\org.eclipse.equinox.launcher_1.6.800.v20240304-1850.jar"
+--      local jdtls_jar_path = home ..
+--      "\\AppData\\Local\\nvim-data\\mason\\packages\\jdtls\\plugins\\org.eclipse.equinox.launcher_1.8.0.v20260804-1928.jar"
 --      local jdtls_config_path = home .. "\\AppData\\Local\\nvim-data\\mason\\packages\\jdtls\\config_win"
 --      --local jdtls_workspace_path = home .. "\\AppData\\Local\\nvim-data\\jdtls-workspace"
 
@@ -39,7 +40,7 @@ return {
 --          -- 💀
 --          -- This is the default if not provided, you can remove it. Or adjust as needed.
 --          -- One dedicated LSP server & client will be started per unique root_dir
---          root_dir = require('jdtls.setup').find_root({'.git', 'mvnw',  'pom.xml', 'gradlew', 'build.gradle'}),
+--          root_dir = require('jdtls.setup').find_root({ '.git', 'mvnw', 'pom.xml', 'gradlew', 'build.gradle' }),
 
 --          -- Here you can configure eclipse.jdt.ls specific settings
 --          -- See https://github.com/eclipse/eclipse.jdt.ls/wiki/Running-the-JAVA-LS-server-from-the-command-line#initialize-request
@@ -68,4 +69,3 @@ return {
 --      -- not need to require("jdtls.setup").add_commands(), start automatically adds commands
 --  end
 }
-
