@@ -24,6 +24,7 @@ return {
       },
       filters = {
         dotfiles = false,
+        custom = { "\\.uid$" },
       },
       actions = {
         open_file = {
