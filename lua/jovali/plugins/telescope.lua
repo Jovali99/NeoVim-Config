@@ -15,6 +15,7 @@ return {
         telescope.setup({
             defaults = {
                 path_display = { "truncate " },
+                file_ignore_patterns = { "%.tscn$", "%.uid$" },
             },
         })
         telescope.load_extension('fzf')
